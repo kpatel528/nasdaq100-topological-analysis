@@ -173,8 +173,7 @@ L_t = D_t - W_t (Graph Laplacian) r_smooth = r_t - α·L_t·r_t (Diffusion) ε_t
 | **Data Integrity** | 99.8% |
 | **Prediction Accuracy** | 51.73% (vs 50% baseline) |
 | **Portfolio Volatility Reduction** | 18% in backtesting |
-| **Downturn Prediction** | 3 days in advance |
-| **Co-Crash Detection** | 85% confidence |
+| **Co-Crash Rule (NVDA → AMAT)** | 71% confidence, 4x lift |
 
 ### 🔍 Key Insights
 
@@ -218,58 +217,78 @@ nasdaq100-topological-analysis/ ├── data.ipynb # Data cleaning & EDA ├�
 ```bash
 Python 3.9+
 Jupyter Notebook
+```
 
-Installation
-Clone the repository
+### Installation
+
+Clone the repository:
+```bash
 git clone https://github.com/kpatel528/nasdaq100-topological-analysis.git
 cd nasdaq100-topological-analysis
+```
 
-Install dependencies
+Install dependencies:
+```bash
 pip install pandas numpy scikit-learn matplotlib seaborn gudhi jupyter
+```
 
-Launch Jupyter
+Launch Jupyter:
+```bash
 jupyter notebook
+```
 
-Run notebooks in order
-data.ipynb → Data cleaning
-finaltest.ipynb → ML models
-graph_and_diffusion.ipynb → Graph analysis
-persistent_homology.ipynb → TDA
-📊 Notebooks
-Notebook	Description	Key Outputs
-data.ipynb	Data cleaning & EDA	cleaned_stock_data.csv
-finaltest.ipynb	Decision Tree & K-Means	Accuracy: 51.73%, 4 clusters
-graph_and_diffusion.ipynb	Graph Laplacian diffusion	mispricing_residuals.csv
-persistent_homology.ipynb	TDA & persistent homology	topology_features.csv
-🎓 Academic Context
+Run the notebooks in order:
+
+- data.ipynb → Data cleaning
+- finaltest.ipynb → ML models
+- graph_and_diffusion.ipynb → Graph analysis
+- persistent_homology.ipynb → TDA
+
+## 📊 Notebooks
+
+| Notebook | Description | Key Outputs |
+|---|---|---|
+| data.ipynb | Data cleaning & EDA | cleaned_stock_data.csv |
+| finaltest.ipynb | Decision Tree & K-Means | Accuracy: 51.73%, 4 clusters |
+| graph_and_diffusion.ipynb | Graph Laplacian diffusion | mispricing_residuals.csv |
+| persistent_homology.ipynb | TDA & persistent homology | topology_features.csv |
+
+## 🎓 Academic Context
+
 
 This project was completed as part of SEA500 Data Mining coursework at Seneca Polytechnic (Fall 2025).
 
 Target Audience: Portfolio managers, investment firms, quantitative researchers
 
-🔮 Future Work
+
+## 🔮 Future Work
+
  Extend to other indices (S&P 500, Russell 2000)
  Implement deep learning models (LSTM, Transformers)
  Real-time streaming analysis
  Interactive dashboard (Tableau/Plotly)
  Options pricing using topology features
-📫 Contact
+
+## 📫 Contact
+
 
 Krish Patel
 📧 Email: patkrni123@gmail.com
 💼 LinkedIn: linkedin.com/in/krish-patel-0babb3247
 🐙 GitHub: @kpatel528
 
-📄 License
+
+## 📄 License
+
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-🙏 Acknowledgments
+
+## 🙏 Acknowledgments
+
 Seneca Polytechnic – SEA500 Data Mining Course
 NASDAQ – Historical market data
 Gudhi Library – Topological Data Analysis tools
 Scikit-Learn – Machine learning framework
 
 ⭐ If you find this project interesting, please consider starring the repository!
-
-Perfect! Just copy this entire markdown and paste it into your README.md file in the nasdaq100-topological-analysis repository. 🚀
